@@ -3,6 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    transition: all 0.3s ease-in-out;
 }
 
 /* ===== BODY ===== */
@@ -27,17 +28,15 @@ body::before {
 
 /* ===== HEADER ===== */
 .header {
-
     background: linear-gradient(135deg, #0066cc, #004a99);
     color: white;
     position: relative;
     width: 100%;
     height: 60px;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    /* center title */
-
     border-radius: 0 0 10px 10px;
 }
 
@@ -168,19 +167,24 @@ tr:hover td {
     color: #c62828;
 }
 
-/* ===== MOBILE ===== */
+/* ===== MOBILE RESPONSIVE ===== */
 @media (max-width: 768px) {
 
     .container {
         margin: 15px;
+        padding: 15px;
     }
 
     input {
         width: 100%;
+        margin: 5px 0;
     }
 
     .form-row {
-        text-align: left;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
     }
 
     button {
@@ -190,16 +194,20 @@ tr:hover td {
     th,
     td {
         font-size: 12px;
+        padding: 6px;
     }
 
     .header {
-        height: 70px;
+        height: auto;
+        padding: 10px;
+        flex-direction: column;
     }
 
     .logo {
         height: 35px;
-        left: 10px;
-        justify-content: center;
+        position: relative;
+        left: 0;
+        margin-bottom: 5px;
     }
 
     .header h2 {
@@ -207,8 +215,8 @@ tr:hover td {
     }
 }
 
-/* ===== SMALL MOBILE ===== */
 @media (max-width: 480px) {
+
     body {
         background-size: 250px auto;
     }
@@ -216,5 +224,6 @@ tr:hover td {
     th,
     td {
         font-size: 11px;
+        padding: 5px;
     }
 }
