@@ -1,0 +1,220 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background: url("img/logo.png") no-repeat center center fixed;
+    background-size: 500px auto;
+    background-color: #eaf3ff;
+
+    color: #111;
+}
+
+/* ===== OVERLAY ===== */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.25);
+    z-index: -1;
+}
+
+/* ===== HEADER ===== */
+.header {
+
+    background: linear-gradient(135deg, #0066cc, #004a99);
+    color: white;
+    position: relative;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* center title */
+
+    border-radius: 0 0 10px 10px;
+}
+
+/* ===== LOGO LEFT ===== */
+.logo {
+    position: absolute;
+    left: 15px;
+    height: 40px;
+}
+
+/* ===== TITLE CENTER ===== */
+.header h2 {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== FORM ROW ===== */
+.form-row {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* ===== INPUT (SMALL) ===== */
+input {
+    width: 220px;
+    padding: 6px 8px;
+    font-size: 13px;
+
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin: 5px;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #0066cc;
+    box-shadow: 0 0 5px rgba(0, 102, 204, 0.3);
+    outline: none;
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 6px 12px;
+    font-size: 13px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: linear-gradient(135deg, #0066cc, #004a99);
+    color: #fff;
+    cursor: pointer;
+
+    margin: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 102, 204, 0.3);
+}
+
+/* ===== RED BUTTON ===== */
+.red {
+    background: linear-gradient(135deg, #d32f2f, #a30000);
+}
+
+/* ===== TABLE ===== */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 8px;
+    font-size: 13px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: linear-gradient(135deg, #0066cc, #004a99);
+    color: white;
+}
+
+tr:hover td {
+    background: #f2f7ff;
+}
+
+/* ===== STATUS ===== */
+.status {
+    padding: 3px 8px;
+    border-radius: 15px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.present {
+    background: #d4edda;
+    color: #2e7d32;
+}
+
+.absent {
+    background: #f8d7da;
+    color: #c62828;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+    .container {
+        margin: 15px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .form-row {
+        text-align: left;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    th,
+    td {
+        font-size: 12px;
+    }
+
+    .header {
+        height: 70px;
+    }
+
+    .logo {
+        height: 35px;
+        left: 10px;
+        justify-content: center;
+    }
+
+    .header h2 {
+        font-size: 16px;
+    }
+}
+
+/* ===== SMALL MOBILE ===== */
+@media (max-width: 480px) {
+    body {
+        background-size: 250px auto;
+    }
+
+    th,
+    td {
+        font-size: 11px;
+    }
+}
